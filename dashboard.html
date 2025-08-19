@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لوحة التحكم - خلية النحل الذكية</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <img src="images/logo.png" alt="شعار مهندس حسين" class="logo">
+  <h1>لوحة التحكم - مهندس حسين</h1>
+</header>
+
+<main>
+<section id="hives">
+  <h2>خلاياك</h2>
+  <button id="addHive">➕ إضافة خلية جديدة</button>
+  <div class="hive-list">
+    <!-- الخلايا ستظهر هنا -->
+  </div>
+</section>
+
+<section id="readings">
+  <h2>قراءات الخلية</h2>
+  <div class="reading-cards">
+    <div class="reading-card">
+      <img src="icons/temperature.svg" alt="حرارة">
+      <p>درجة الحرارة: <span id="tempValue">--</span> °C</p>
+    </div>
+    <div class="reading-card">
+      <img src="icons/humidity.svg" alt="رطوبة">
+      <p>الرطوبة: <span id="humidityValue">--</span> %</p>
+    </div>
+    <div class="reading-card">
+      <img src="icons/sound.svg" alt="صوت">
+      <p>مستوى الصوت: <span id="soundValue">--</span> dB</p>
+    </div>
+    <div class="reading-card">
+      <img src="icons/weight.svg" alt="وزن">
+      <p>وزن الخلية: <span id="weightValue">--</span> kg</p>
+    </div>
+  </div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

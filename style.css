@@ -1,0 +1,18 @@
+body { font-family: "Tahoma", sans-serif; margin:0; background:#f9f9f9; color:#333; }
+header { background:#ffc107; padding:1rem; text-align:center; display:flex; align-items:center; gap:1rem; justify-content:center; }
+.logo { height:50px; }
+h1,h2 { margin:0.5rem 0; }
+.login-container { max-width:400px; margin:5rem auto; padding:2rem; background:#fff; border-radius:12px; box-shadow:0 2px 10px rgba(0,0,0,0.1); text-align:center; }
+.login-container input { width:100%; padding:.8rem; margin:.5rem 0; border-radius:8px; border:1px solid #ccc; }
+.login-container button { padding:.8rem 1rem; border:none; border-radius:8px; background:#ffc107; font-weight:bold; cursor:pointer; }
+.login-container button:hover { background:#e0a800; }
+.login-container a { color:#000; text-decoration:underline; cursor:pointer; }
+
+main { max-width:900px; margin:2rem auto; padding:1rem; }
+#hives { margin-bottom:2rem; }
+#addHive { padding:.5rem 1rem; border:none; border-radius:8px; background:#4CAF50; color:#fff; cursor:pointer; }
+#addHive:hover { background:#45a049; }
+.hive-list { display:flex; flex-wrap:wrap; gap:1rem; margin-top:1rem; }
+.reading-cards { display:flex; flex-wrap:wrap; gap:1rem; }
+.reading-card { background:#fff; padding:1rem; border-radius:12px; box-shadow:0 2px 6px rgba(0,0,0,0.1); flex:1 1 200px; text-align:center; }
+.reading-card img { height:50px; margin-bottom:.5rem; }
